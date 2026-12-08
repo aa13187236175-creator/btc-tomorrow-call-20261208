@@ -11,8 +11,8 @@ import pathlib
 # The entry itself: one plain string, so the output call is exactly
 # what was written — no joining, no surprises.
 ENTRY_LINE = (
-    "BULLISH for tomorrow: BTC reclaimed $47k after defending $40.9k, and "
-    "the Fed's guidance is the trigger — a dovish lean opens $50k. "
+    "BULLISH for tomorrow: BTC reclaimed $47k after buyers defended $40.9k, "
+    "and the Fed's guidance is the trigger — a dovish lean puts $50k on the table. "
     "Invalidated on a daily close below $45,800; then the weekend low gets "
     "retested, not bought."
 )
