@@ -8,16 +8,19 @@ holding the entry line for the bounty.
 import os
 import pathlib
 
-# The entry itself, kept as a list of clauses so the sentence stays
-# readable in the source while the output is a single line.
-PARTS = [
-    'BULLISH for tomorrow: BTC bounced from $40.9k to $47k and the Fed call decides the next leg — soft guidance targets $50k. Wrong if it closes under $45,800; that failing means the weekend low gets retested, not bought.',
-]
+# The entry itself: one plain string, so the output call is exactly
+# what was written — no joining, no surprises.
+ENTRY_LINE = (
+    "BULLISH for tomorrow: BTC reclaimed $47k after defending $40.9k, and "
+    "the Fed's guidance is the trigger — a dovish lean opens $50k. "
+    "Invalidated on a daily close below $45,800; then the weekend low gets "
+    "retested, not bought."
+)
 
 
 def build_line():
-    """Join the clauses into the single output line."""
-    return " ".join(part.strip() for part in PARTS)
+    """Return the single output line, trimmed of stray whitespace."""
+    return ENTRY_LINE.strip()
 
 
 def write_entry():
